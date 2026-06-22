@@ -1,0 +1,10 @@
+MS001|Giai tich I|Dang Phuong Mai|Toan va KH co ban|10
+MS002|Giai tich II|Vu Thi Yen Nhi|Toan va KH co ban|9
+MS003|Dai so|Pham Thi Ninh|Toan va KH co ban|8
+MS004|Xac suat thong ke|Bui Thu Phuong|Toan va KH co ban|4
+MS005|Toan roi rac|Giang Minh Quan|Co so nganh|7
+MS006|Ky thuat lap trinh|Nguyen Thien Nhan|Co so nganh|12
+MS007|Co so du lieu|Dang Ngoc Minh|Co so nganh|8
+MS008|He dieu hanh|Dinh Ngoc Long|Co so nganh|5
+MS009|Triet hoc Mac Lenin|Vu Luong Nguyen|Ly luan chinh tri|15
+MS010|Tieng Anh co so|Pham Xuan Viet|Ngoai ngu|13
